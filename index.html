@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Análisis de la landing de jubilación patronal · Actuaria</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Visitas, contactos, mapas de calor y recomendaciones de la landing de estudio actuarial de jubilación patronal, del 11 al 28 de diciembre de 2026 frente a las 18 jornadas previas.">
+<meta name="theme-color" content="#151f47">
+<link rel="icon" type="image/png" href="https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a9883c0a48926ccd2c2e1f4_Light.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  @font-face { font-family: "Lemon Milk Pro"; src: url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a8349e767be686373ed8862_Lemon%20Milk%20Pro%20Regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Lemon Milk Pro"; src: url("https://cdn.prod.website-files.com/6967c96e0fba2ea4f94d3c69/6a8349e6425dae8dfa2a027d_Lemon%20Milk%20Pro%20Bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+  :root { --navy:#151f47; --indigo:#4c64d9; --orange:#df5e2d; --base:#f3f6fc; --card:#e8ecf4; --ink:#1b2347; --muted:#5b6485; --line:#d5dbea; --ok:#1b5e20; --warn:#663c00; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--base); color:var(--ink); font-family:"Prompt",system-ui,sans-serif; font-weight:400; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a { color:var(--indigo); }
+  .wrap { width:min(1080px, 100% - 40px); margin-inline:auto; }
+  header { background:var(--navy); color:#fff; padding:56px 0 64px; }
+  .eyebrow { font-family:"Nunito",sans-serif; font-weight:800; letter-spacing:.12em; text-transform:uppercase; font-size:.8rem; color:#ffbba1; margin:0 0 14px; }
+  h1 { font-family:"Lemon Milk Pro","Nunito",sans-serif; font-weight:700; font-size:clamp(1.6rem, 4.6vw, 2.8rem); line-height:1.15; margin:0 0 16px; }
+  header p { max-width:68ch; margin:0 0 8px; color:#d7defa; }
+  header a { color:#fff; }
+  h2 { font-family:"Lemon Milk Pro","Nunito",sans-serif; font-weight:700; font-size:clamp(1.15rem, 2.8vw, 1.6rem); line-height:1.25; margin:0 0 10px; color:var(--navy); }
+  h3 { font-family:"Nunito",sans-serif; font-weight:800; font-size:1.05rem; margin:0 0 10px; color:var(--navy); }
+  section { padding:44px 0 8px; }
+  .lead { color:var(--muted); max-width:72ch; margin:0 0 22px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px,1fr)); gap:18px; margin-top:-34px; }
+  .card { background:var(--card); border-radius:22px; padding:22px 24px; box-shadow:9px 9px 20px rgba(163,177,205,.45), -9px -9px 20px rgba(255,255,255,.9); }
+  .kpi .n { font-family:"Lemon Milk Pro","Nunito",sans-serif; font-weight:700; font-size:2.3rem; line-height:1.1; color:var(--navy); }
+  .kpi .l { font-family:"Nunito",sans-serif; font-weight:800; font-size:.9rem; margin:6px 0 2px; }
+  .kpi .v { font-size:.85rem; color:var(--muted); }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px,1fr)); gap:22px; }
+  .bar { display:grid; grid-template-columns:130px 1fr 92px; gap:12px; align-items:center; margin:9px 0; font-size:.92rem; }
+  .bar .t { height:14px; border-radius:99px; background:#d9dfee; overflow:hidden; }
+  .bar .t i { display:block; height:100%; border-radius:99px; background:linear-gradient(90deg,var(--indigo),#7d90ee); }
+  .bar .t i.o { background:linear-gradient(90deg,var(--orange),#f08a5f); }
+  .bar b { font-family:"Nunito",sans-serif; font-weight:800; text-align:right; white-space:nowrap; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-family:"Nunito",sans-serif; font-weight:800; color:var(--navy); font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; }
+  td.num, th.num { text-align:right; white-space:nowrap; }
+  .up { color:var(--ok); font-weight:600; }
+  .dn { color:var(--warn); font-weight:600; }
+  .tag { display:inline-block; font-family:"Nunito",sans-serif; font-weight:800; font-size:.72rem; padding:3px 10px; border-radius:99px; background:#dfe5f7; color:var(--navy); margin-right:6px; }
+  .reco { counter-reset: r; display:grid; gap:16px; }
+  .reco .card { position:relative; padding-left:70px; }
+  .reco .card::before { counter-increment:r; content:counter(r); position:absolute; left:22px; top:20px; width:34px; height:34px; border-radius:50%; background:var(--navy); color:#fff; font-family:"Nunito",sans-serif; font-weight:900; display:grid; place-items:center; }
+  .reco p { margin:0; }
+  .note { font-size:.88rem; color:var(--muted); }
+  .note li { margin:6px 0; }
+  footer { margin-top:56px; background:var(--navy); color:#c5cdee; padding:30px 0; font-size:.88rem; }
+  footer a { color:#fff; }
+  @media (max-width:560px) { .bar { grid-template-columns:96px 1fr 76px; gap:8px; font-size:.84rem; } .card { padding:18px; } .reco .card { padding-left:62px; } th, td { padding:8px 6px; font-size:.85rem; } }
+  .scroll-x { overflow-x:auto; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Área de Diseño de Producto UX UI · 29 de diciembre de 2026</p>
+    <h1>Análisis de la landing de estudio actuarial de jubilación patronal</h1>
+    <p>Página analizada: <a href="https://actuaria.com/estudio-actuarial-jubilacion-patronal" target="_blank" rel="noopener">actuaria.com/estudio-actuarial-jubilacion-patronal</a>, en producción con su diseño de conversión desde el 11 de diciembre.</p>
+    <p>Se compara el <b>11–28 de diciembre</b> (18 días con la landing nueva) con el <b>23 de noviembre–10 de diciembre</b> (18 días previos). Fuentes: Google Analytics 4 y Microsoft Clarity.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="kpis">
+    <div class="card kpi"><div class="n">296</div><div class="l">Usuarios</div><div class="v">antes 83 · 3,6 veces más</div></div>
+    <div class="card kpi"><div class="n">297</div><div class="l">Sesiones</div><div class="v">antes 56 · 5,3 veces más</div></div>
+    <div class="card kpi"><div class="n">10</div><div class="l">Contactos</div><div class="v">antes 1 · 5 formularios, 4 WhatsApp, 1 teléfono</div></div>
+    <div class="card kpi"><div class="n">3,4 %</div><div class="l">Contactos por usuario</div><div class="v">antes 1,2 %</div></div>
+  </div>
+
+  <section>
+    <h2>1. Visitas</h2>
+    <p class="lead">El tráfico se multiplicó con la landing nueva y viene sobre todo de la búsqueda de pago. Seis de cada diez usuarios entran desde el celular.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Usuarios por canal (11–28 dic)</h3>
+        <div class="bar"><span>Búsqueda de pago</span><span class="t"><i style="width:100%"></i></span><b>212 · 71 %</b></div>
+        <div class="bar"><span>Búsqueda orgánica</span><span class="t"><i style="width:17.5%"></i></span><b>37</b></div>
+        <div class="bar"><span>Redes de pago</span><span class="t"><i style="width:11.3%"></i></span><b>24</b></div>
+        <div class="bar"><span>Redes orgánicas</span><span class="t"><i style="width:5.7%"></i></span><b>12</b></div>
+        <div class="bar"><span>Directo</span><span class="t"><i style="width:3.8%"></i></span><b>8</b></div>
+        <div class="bar"><span>Otros</span><span class="t"><i style="width:3.3%"></i></span><b>7</b></div>
+        <p class="note">Un usuario puede aparecer en más de un canal; la suma supera el total. En Clarity, 210 de 247 sesiones llegan desde Google y el 74 % son usuarios nuevos.</p>
+      </div>
+      <div class="card">
+        <h3>Dispositivo y tiempo</h3>
+        <div class="bar"><span>Celular</span><span class="t"><i style="width:64%"></i></span><b>190 · 64 %</b></div>
+        <div class="bar"><span>Computadora</span><span class="t"><i style="width:36%"></i></span><b>106 · 36 %</b></div>
+        <p class="note">Tiempo medio de interacción: 24 s (antes 22 s). La búsqueda de pago interactúa 22 s y la orgánica 50 s.</p>
+        <p class="note">La demanda tuvo su pico el 15 de diciembre (48 usuarios en el día) y bajó a 51–60 vistas diarias entre el 24 y el 27, probablemente por las fiestas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Contactos conseguidos</h2>
+    <p class="lead">Se pasó de un contacto en 18 días a diez. Cinco llegaron por el formulario (evento <i>generate_lead</i> hacia Cliente 360) y cinco por WhatsApp o teléfono.</p>
+    <div class="grid2">
+      <div class="card scroll-x">
+        <h3>Antes y después</h3>
+        <table>
+          <thead><tr><th>Evento</th><th class="num">23 nov–10 dic</th><th class="num">11–28 dic</th></tr></thead>
+          <tbody>
+            <tr><td>Formulario (lead)</td><td class="num">0</td><td class="num up">5</td></tr>
+            <tr><td>Clic en WhatsApp</td><td class="num">1</td><td class="num up">4</td></tr>
+            <tr><td>Clic en teléfono</td><td class="num">0</td><td class="num up">1</td></tr>
+            <tr><td><b>Total</b></td><td class="num"><b>1</b></td><td class="num up"><b>10</b></td></tr>
+            <tr><td>Contactos por usuario</td><td class="num">1,2 %</td><td class="num up">3,4 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card scroll-x">
+        <h3>Contactos por canal (11–28 dic)</h3>
+        <table>
+          <thead><tr><th>Canal</th><th class="num">Usuarios</th><th class="num">Contactos</th><th class="num">Tasa</th></tr></thead>
+          <tbody>
+            <tr><td>Búsqueda de pago</td><td class="num">212</td><td class="num">3</td><td class="num dn">1,4 %</td></tr>
+            <tr><td>Búsqueda orgánica</td><td class="num">37</td><td class="num">3</td><td class="num up">8,1 %</td></tr>
+            <tr><td>Redes de pago</td><td class="num">24</td><td class="num">3</td><td class="num up">12,5 %</td></tr>
+            <tr><td>Redes orgánicas</td><td class="num">12</td><td class="num">1</td><td class="num">8,3 %</td></tr>
+            <tr><td>Directo</td><td class="num">8</td><td class="num">0</td><td class="num">0 %</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Celular: 6 contactos con 190 usuarios (3,2 %). Computadora: 4 con 106 (3,8 %).</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px">Referencia: la página anterior en WordPress registró 54 conversiones en 1.140 visitas en un año (5,77 %). No es comparable con la tabla: el periodo y la definición de conversión son distintos. En contactos absolutos, diez en 18 días equivalen a unos 200 al año, frente a unos 54.</p>
+  </section>
+
+  <section>
+    <h2>3. Comportamiento y mapas de calor</h2>
+    <p class="lead">Datos de Clarity filtrados por esta página. La usabilidad mejoró: los clics fallidos y los retrocesos rápidos bajaron a menos de la mitad. La profundidad de desplazamiento cayó, en parte porque llega más tráfico de pago.</p>
+    <div class="grid2">
+      <div class="card scroll-x">
+        <h3>Indicadores de Clarity</h3>
+        <table>
+          <thead><tr><th>Indicador</th><th class="num">23 nov–10 dic</th><th class="num">11–28 dic</th></tr></thead>
+          <tbody>
+            <tr><td>Sesiones (sin bots)</td><td class="num">67</td><td class="num">247</td></tr>
+            <tr><td>Clics fallidos</td><td class="num">22,4 %</td><td class="num up">8,1 %</td></tr>
+            <tr><td>Retrocesos rápidos</td><td class="num">10,5 %</td><td class="num up">4,1 %</td></tr>
+            <tr><td>Profundidad de desplazamiento</td><td class="num">50,7 %</td><td class="num dn">35,2 %</td></tr>
+            <tr><td>Tiempo activo por sesión</td><td class="num">2,1 min</td><td class="num">1,7 min</td></tr>
+            <tr><td>Errores de JavaScript</td><td class="num">0</td><td class="num">0</td></tr>
+            <tr><td>Rendimiento</td><td class="num">83/100</td><td class="num">80/100</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Carga: LCP 1,9 s y CLS 0,024 (buenos); INP 310 ms (necesita mejoras).</p>
+      </div>
+      <div class="card">
+        <h3>¿Cuánto de la página se recorre?</h3>
+        <p class="note" style="margin-top:0">Porcentaje de visitantes que llega a cada punto.</p>
+        <div class="bar"><span>Celular al 25 %</span><span class="t"><i class="o" style="width:30.7%"></i></span><b>31 %</b></div>
+        <div class="bar"><span>Celular al 50 %</span><span class="t"><i class="o" style="width:12%"></i></span><b>12 %</b></div>
+        <div class="bar"><span>Celular al final</span><span class="t"><i class="o" style="width:1%"></i></span><b>1 %</b></div>
+        <div class="bar"><span>Compu al 25 %</span><span class="t"><i style="width:61.5%"></i></span><b>62 %</b></div>
+        <div class="bar"><span>Compu al 50 %</span><span class="t"><i style="width:42.2%"></i></span><b>42 %</b></div>
+        <div class="bar"><span>Compu al final</span><span class="t"><i style="width:22%"></i></span><b>22 %</b></div>
+        <p class="note">Base: 192 vistas en celular y 109 en computadora.</p>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card">
+        <h3>Dónde se toca en el celular</h3>
+        <p class="note" style="margin-top:0">36 toques en 192 vistas.</p>
+        <ul class="note">
+          <li><b>El título principal</b>, que no es un enlace: 6 toques (17 %).</li>
+          <li><b>La flecha «siguiente» del carrusel</b>: 6 toques (17 %).</li>
+          <li><b>La barra de WhatsApp</b>: 3 toques (8 %).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Dónde se hace clic en la computadora</h3>
+        <p class="note" style="margin-top:0">59 clics.</p>
+        <ul class="note">
+          <li><b>«Calculadas por trabajador»</b>: 7 clics (12 %).</li>
+          <li><b>«Cómo funciona»</b>: 4 clics (7 %).</li>
+          <li><b>«Cotiza tu estudio»</b>: 3 clics (5 %).</li>
+        </ul>
+        <p class="note">Eventos de Clarity: 13 sesiones con «Solicitar presupuesto» y 3 con «Pedido correcto».</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Conclusiones y recomendaciones</h2>
+    <div class="reco">
+      <div class="card"><h3>La búsqueda de pago convierte poco</h3><p>Aporta siete de cada diez usuarios y convierte 1,4 %, frente al 8 % de la búsqueda orgánica. Conviene revisar términos de búsqueda, palabras clave y costo por contacto en Google Ads (esta lectura no tuvo acceso al costo).</p></div>
+      <div class="card"><h3>En celular casi todos se van antes del primer cuarto</h3><p>Solo el 31 % llega al 25 % de la página. Hay que asegurar que el formulario o un botón «Cotiza» se vean sin hacer scroll; hoy solo la barra de WhatsApp es fija. Que toquen el título sugiere que esperan algo interactivo.</p></div>
+      <div class="card"><h3>La landing nueva mejoró la usabilidad</h3><p>Los clics fallidos pasaron de 22 % a 8 % y los retrocesos rápidos de 10 % a 4 %. La menor profundidad de scroll es esperable con más tráfico de pago, que lee menos.</p></div>
+      <div class="card"><h3>Medir mejor el formulario</h3><p>Clarity no ve dentro del formulario de Cliente 360, así que no sabemos en qué campo abandonan. Se pueden añadir eventos de inicio y error en Google Tag Manager. Además, el <i>page_view</i> de GA4 se dispara unas cinco veces por sesión por los enlaces <i>#form</i>: para contar visitas hay que usar sesiones y usuarios.</p></div>
+      <div class="card"><h3>Repetir el análisis en enero</h3><p>Diez contactos son una muestra pequeña y diciembre es atípico por el cierre de año. Vale comparar de nuevo a fines de enero.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Notas de método</h2>
+    <ul class="note">
+      <li>Periodos de 18 días cada uno, hora de Ecuador. El tráfico interno está filtrado en GA4 desde el 21 de octubre y Clarity bloquea la IP de la oficina.</li>
+      <li>Las cifras de GA4 suman la versión en español y la de inglés de la página; la de inglés casi no tiene tráfico (4 vistas).</li>
+      <li>Clarity excluye sesiones de bots (112 en el periodo nuevo y 4 en el previo) y no mide el interior del formulario incrustado.</li>
+      <li>Los contactos de GA4 son eventos clave de la página: formulario, clic en WhatsApp y clic en teléfono. Los clics de WhatsApp y teléfono indican intención, no una conversación confirmada.</li>
+      <li>Las landings <i>estudio-actuarial.actuaria.com</i> y <i>cotizar.actuaria.com</i> son otros sitios y no se incluyen.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Área de Diseño de Producto UX UI · Actuaria Consultores · Datos de Google Analytics 4 y Microsoft Clarity, al 28 de diciembre de 2026. Página de uso interno, sin indexar.</div>
+</footer>
+</body>
+</html>
